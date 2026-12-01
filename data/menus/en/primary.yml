@@ -1,6 +1,25 @@
 ---
 title: Primary
 items:
+- title: Calls for papers
+  slug: calls-for-papers
+  target: "/special-calls/"
+  kind: page
+  new_tab: false
+  children:
+  - title: 'Special issue: Critiques of degrowth and dialogues between movements'
+    slug: special-issue-critiques-of-degrowth-and-dialogues-between-movements
+    target: "/special-calls/critiques-of-degrowth/"
+    kind: page
+    new_tab: false
+    children: []
+    descendants_targets: []
+    path: "/pages/special-calls/critiques-of-degrowth"
+    file: content/en/pages/special-calls/critiques-of-degrowth/_index.html
+  descendants_targets:
+  - "/special-calls/critiques-of-degrowth/"
+  path: "/pages/special-calls"
+  file: content/en/pages/special-calls/_index.html
 - title: Publications
   slug: publications
   target: "/volumes/"
