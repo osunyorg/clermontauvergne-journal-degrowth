@@ -1,8 +1,8 @@
 ---
 title: Primary
 items:
-- title: Calls for papers
-  slug: calls-for-papers
+- title: Special calls
+  slug: special-calls
   target: "/special-calls/"
   kind: page
   new_tab: false
